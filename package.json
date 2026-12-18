@@ -1,0 +1,30 @@
+{
+  "name": "complead-node-examples",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "Apache-2.0",
+  "engines": {
+    "node": ">=26"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@compleadai/customer-risk-assessment": "0.1.0-preview.7",
+    "@compleadai/name-screening": "0.1.0-preview.7",
+    "@compleadai/signals": "0.1.0-preview.7",
+    "@compleadai/transaction-fraud-monitoring": "0.1.0-preview.7",
+    "cors": "2.8.6",
+    "express": "5.3.0"
+  },
+  "devDependencies": {
+    "@types/cors": "2.8.19",
+    "@types/express": "5.0.6",
+    "@types/node": "26.6.12",
+    "typescript": "7.1.2",
+    "vitest": "5.1.2"
+  }
+}

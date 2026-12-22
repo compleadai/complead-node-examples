@@ -1,4 +1,4 @@
-// Every @compleadai package ships its own copy of ResponseError and FetchError, so the
+// Every @complead package ships its own copy of ResponseError and FetchError, so the
 // classes are matched by name instead of instanceof.
 
 export interface CompleadError {

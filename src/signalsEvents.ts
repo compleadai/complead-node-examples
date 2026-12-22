@@ -1,4 +1,4 @@
-import type { SignalsApi } from "@compleadai/signals";
+import type { SignalsApi } from "@complead/signals";
 import { randomUUID } from "node:crypto";
 import type { Customer } from "./bankStore.js";
 

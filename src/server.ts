@@ -1,7 +1,7 @@
-import { Configuration as CustomerConfiguration, CustomerApi } from "@compleadai/customer-risk-assessment";
-import { Configuration as ScanConfiguration, ScanApi } from "@compleadai/name-screening";
-import { Configuration as SignalsConfiguration, SignalsApi } from "@compleadai/signals";
-import { Configuration as TransactionConfiguration, TransactionApi } from "@compleadai/transaction-fraud-monitoring";
+import { Configuration as CustomerConfiguration, CustomerApi } from "@complead/customer-risk-assessment";
+import { Configuration as ScanConfiguration, ScanApi } from "@complead/name-screening";
+import { Configuration as SignalsConfiguration, SignalsApi } from "@complead/signals";
+import { Configuration as TransactionConfiguration, TransactionApi } from "@complead/transaction-fraud-monitoring";
 import { createApp } from "./app.js";
 import { BankStore } from "./bankStore.js";
 import { Onboarding } from "./onboarding.js";

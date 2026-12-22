@@ -1,5 +1,5 @@
-import { NameSearchTypeEnum, type ScanApi } from "@compleadai/name-screening";
-import { CustomerTypeEnum, type CustomerApi } from "@compleadai/customer-risk-assessment";
+import { NameSearchTypeEnum, type ScanApi } from "@complead/name-screening";
+import { CustomerTypeEnum, type CustomerApi } from "@complead/customer-risk-assessment";
 import { type BankStore, type Customer, hashPassword } from "./bankStore.js";
 import { isNetworkError, readCompleadError } from "./compleadErrors.js";
 

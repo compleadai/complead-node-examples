@@ -1,4 +1,4 @@
-import { FetchError as ScanFetchError, ResponseError as ScanResponseError } from "@compleadai/name-screening";
+import { FetchError as ScanFetchError, ResponseError as ScanResponseError } from "@complead/name-screening";
 import { vi } from "vitest";
 import { BankStore, hashPassword, type Customer } from "../src/bankStore.js";
 

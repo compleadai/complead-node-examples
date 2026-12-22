@@ -1,4 +1,4 @@
-import { TMCurrencyCodeEnum, TMTransactionDirectionEnum, type TransactionApi } from "@compleadai/transaction-fraud-monitoring";
+import { TMCurrencyCodeEnum, TMTransactionDirectionEnum, type TransactionApi } from "@complead/transaction-fraud-monitoring";
 import type { BankStore, Customer } from "./bankStore.js";
 import { isNetworkError, readCompleadError } from "./compleadErrors.js";
 import type { Settings } from "./settings.js";
